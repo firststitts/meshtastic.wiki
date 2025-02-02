@@ -24,9 +24,3 @@ Meshtastic® is a project that enables you to use inexpensive LoRa radios as a l
 
 ## Get Involved
 If this sounds interesting, much of the information you will need has been gathered in this repo and we will continue to try to keep it up to date as we continue to do more with Meshtastic. For detailed information [meshtastic.org](https://meshtastic.org/docs/about/) has got you covered. For what 1st Stittsville is doing and is finding works or does not work for us, we will try to include that here.
-
-Welcome to the meshtastic wiki!
-
-# this is a ##
-
-## this is a ..
