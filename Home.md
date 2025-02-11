@@ -1,5 +1,5 @@
 # firstStittsMesh
-This repo was created to help document what 1st Stittville Company is doing with Meshtastic. Hopefully this can also be useful for other groups who would also like to get involved with this.
+This repo was created to help document what our group is doing with Meshtastic. Hopefully this can also be useful for other groups who would also like to get involved with this.
 
 ***
 - [Menue](README/MENUE.md)
